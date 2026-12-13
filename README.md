@@ -75,6 +75,6 @@ Images, sounds and other attachments are subject to their respective licenses. Y
 
 ## LINKS
 
-BazzBasic: https://ekbass.github.io/BazzBasic/ GitHub: https://github.com/EkBass/Zchase
+BazzBasic: https://ekbass.github.io/BazzBasic/ 
 
-https://github.com/EkBass/Zchase https://github.com/EkBass/Zchase
+GitHub: https://github.com/EkBass/Zchase
