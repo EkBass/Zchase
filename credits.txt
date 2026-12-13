@@ -1,0 +1,39 @@
+# Credits
+
+## assets/snd/*
+
+- Aftermath.mp3
+- City-of-the-Disturbed.mp3
+- Closing-In-2_Looping.mp3
+- Wicked-Dreams.mp3
+- Zombie-Game.mp3
+
+All by Eric Matyas
+www.soundimage.org
+
+- Death.mp3
+https://pixabay.com/sound-effects/film-special-effects-male-scream-121085/
+
+- Level_passed.mp3
+https://pixabay.com/sound-effects/film-special-effects-11l-victory-1749704548397-358776/
+
+- Countdown.mp3
+https://pixabay.com/sound-effects/people-countdown-122700/
+
+- Game_over.mp3
+https://pixabay.com/sound-effects/film-special-effects-game-over-160612/
+
+- Horror_ambient.mp3
+https://pixabay.com/music/ambient-horror-ambient-dark-atmosphere-586983/
+
+- Purrple Cat.mp3
+- Ghosties.mp3
+https://www.freegamemusic.com/zones/haunted/
+
+
+
+
+## assets/img/*
+
+- intro.png
+EkBass & Google Gemini
